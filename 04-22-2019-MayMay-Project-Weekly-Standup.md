@@ -36,3 +36,12 @@ Hector Alonzo-Torres
 * Blocking
   * Nothing
 
+Chris Roseberry
+* Last Week
+  * API research
+  * figuring out routing
+  * Search bar
+* Up Next
+  * Working more on collection deserialization
+* Blocking
+  * Nothing
